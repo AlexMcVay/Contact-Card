@@ -4,8 +4,8 @@
   --primary-bg: #F5F5F5;
   --primary-text: #333333;
   --header-color: #2C699A;
-  --button-bg: #408EC6;
-  --button-hover: #3070A0;
+  --button-bg: #2F74A8;
+  --button-hover: #245C87;
   --button-highlight: #90CAF9;
 }
 
@@ -22,6 +22,8 @@ body {
 }
 
 #title {
+  text-align: center;
+  padding: 0 20px;
   margin: 50px 0;
 }
 
@@ -30,7 +32,9 @@ body {
   font-size: 28px;
 }
 
-button {
+.button {
+  box-sizing: border-box;
+  text-decoration: none;
   background-color: var(--button-bg);
   color: var(--primary-bg);
   padding: 12px 20px;
@@ -45,7 +49,7 @@ button {
   text-align: center; /* Center text inside the button */
 }
 
-button:hover {
+.button:hover {
   background-color: var(--button-hover);
 }
 
@@ -56,19 +60,14 @@ footer {
   padding: 20px 0;
 }
 
-a{
-  width: 100%;
-  align-content: center;
-}
-
 .copyright {
   font-size: 14px;
 }
 
 /* Responsive adjustments */
 @media (max-width: 600px) {
-  button {
+  .button {
     width: 90%; /* Make buttons full width on smaller screens */
-    margin: 5px 0;
+    margin: 5px auto;
   }
 }
